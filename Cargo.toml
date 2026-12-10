@@ -32,7 +32,7 @@ system_shutdown = "4.1.0"
 winreg = { version = "0.56" }
 windows-service = "0.8.1"
 eventlog = "0.4.0"
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_System_Registry"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_System_Registry"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 toml = "1.1.6"
